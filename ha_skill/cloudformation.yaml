@@ -72,7 +72,7 @@ Resources:
       FunctionName:
         Ref: HASkillResourcePrefix
       Description: LambdaFunction for an Alexa skill to integrate with Home Assistant via HASkill addon
-      Runtime: python3.9
+      Runtime: python3.14
       Code:
         ZipFile: |
           import os
@@ -241,7 +241,7 @@ Resources:
       FunctionName:
         Fn::Sub: "${HASkillResourcePrefix}-auth-handler"
       Description: LambdaFunction to generate dummy auth token to integrate with Home Assistant via HASkill addon
-      Runtime: python3.9
+      Runtime: python3.14
       Code:
         ZipFile: |
           import json
