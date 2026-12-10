@@ -6,6 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [1.0.8]
 - Update to python 3.14
+- Set default build to alpine
 
 ## [1.0.7]
 - Handle large responses by splitting the response across messages
